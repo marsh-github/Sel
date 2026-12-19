@@ -1,4 +1,9 @@
+![Sel](https://raw.githubusercontent.com/marsh-github/Sel/refs/heads/master/sel.png)
+
 # Sel
+![mit](https://img.shields.io/badge/MIT-green) ![cpp](https://img.shields.io/badge/C%2B%2B-00599C?logo=c%2B%2B&logoColor=white)
+
+---
 
 Sel (Small Embeddable Language) is a small, fast, and embeddable interpreted scripting language built around Object-Oriented, Functional, and Procedural programming paradigms.
 
