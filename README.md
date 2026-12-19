@@ -9,3 +9,45 @@ Sel (Small Embeddable Language) is a small, fast, and embeddable interpreted scr
 
 
 Coincidentally, Sel is also short for the Greek word Selene, which means Moon. Sel was inspired by [Lua](https://www.lua.org/), which means Moon in portuguese. The Greek naming scheme aligns with other related projects, such as [DeltaEngine](https://github.com/marsh-github/DeltaEngine2).
+
+# Examples
+
+Print Statement:
+
+```
+print("Hello, World!")
+```
+
+Fibonacci Function:
+
+```
+func fib(n)
+	var a, b = 0, 1
+	for n times
+		a, b = b, a + b
+	end
+	return a
+end
+```
+
+Classes & Inheritance:
+
+```
+class animal
+	priv species
+	prot name
+
+	pub func getspecies()
+		return species
+	end
+end
+
+class dog extends animal
+	dog(n)
+		this.name = n
+	end
+end
+
+var carl = dog("carl")
+print(carl.getspecies())
+```
