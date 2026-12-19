@@ -56,9 +56,6 @@
     <ClInclude Include="Src\Compiler\Assembler.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Src\Compiler\Compiler.hpp">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="Src\Sel.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>

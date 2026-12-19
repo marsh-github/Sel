@@ -147,7 +147,6 @@
     <ClInclude Include="Src\Common\Keywords.hpp" />
     <ClInclude Include="Src\Common\Types.hpp" />
     <ClInclude Include="Src\Compiler\Assembler.hpp" />
-    <ClInclude Include="Src\Compiler\Compiler.hpp" />
     <ClInclude Include="Src\Sel.hpp" />
     <ClInclude Include="Src\VM\Class.hpp" />
     <ClInclude Include="Src\VM\Function.hpp" />
