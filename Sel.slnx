@@ -1,7 +1,6 @@
 <Solution>
   <Configurations>
     <Platform Name="x64" />
-    <Platform Name="x86" />
   </Configurations>
   <Project Path="Sel/Sel.vcxproj" Id="4b80cdd2-3ba8-4bcf-86f3-118261cf56d2" />
 </Solution>
